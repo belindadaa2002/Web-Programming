@@ -65,22 +65,33 @@ yarn start
 
 ## Git 管理
 
-專案已配置好 Git 相關設定（`.gitignore`），使用以下命令初始化 Git 倉庫並進行版本控制：
+專案已初始化 Git 倉庫並創建初始提交。
 
+### 上傳到 GitHub
+
+詳細步驟請參考 [GITHUB_DEPLOY.md](./GITHUB_DEPLOY.md)
+
+**快速步驟：**
+
+1. 在 GitHub 上創建新倉庫
+2. 連接本地倉庫到 GitHub：
 ```bash
-# 初始化 Git 倉庫（如果尚未初始化）
-git init
-
-# 添加所有文件
-git add .
-
-# 創建初始提交
-git commit -m "Initial commit: Belinda Huang professional website"
+git remote add origin https://github.com/YOUR_USERNAME/REPOSITORY_NAME.git
+git branch -M main
+git push -u origin main
 ```
 
-之後可以使用以下命令進行日常的版本控制：
+3. （可選）啟用 GitHub Pages 讓網站可以在網路上訪問
+
+### 日常版本控制
 
 ```bash
+# 添加所有更改
 git add .
+
+# 提交更改
 git commit -m "你的提交訊息"
+
+# 推送到 GitHub
+git push
 ```

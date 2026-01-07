@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #ffffff;
+    color: #37352f;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    max-width: 100%;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+    z-index: 100;
+    padding: 14px 96px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #37352f;
+    margin-bottom: 12px;
+    letter-spacing: -0.03em;
+}
+
+.nav {
+    display: flex;
+    gap: 24px;
+    margin-top: 8px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #787774;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 3px;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    background-color: rgba(55, 53, 47, 0.08);
+    color: #37352f;
+}
+
+.nav-link.active {
+    color: #37352f;
+    background-color: rgba(55, 53, 47, 0.08);
+}
+
+.main-content {
+    margin-top: 140px;
+    flex: 1;
+    overflow-y: auto;
+    padding: 0 96px 48px;
+}
+
+.page {
+    display: none;
+    min-height: calc(100vh - 140px);
+}
+
+.page.active {
+    display: block;
+}
+
+.page-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #37352f;
+}
+
+.page-content p {
+    margin-bottom: 16px;
+}
+
+.page-content ul {
+    margin-bottom: 16px;
+    padding-left: 24px;
+    list-style-type: disc;
+}
+
+.page-content li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.page-content strong {
+    font-weight: 600;
+    color: #37352f;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+/* Scrollbar styling for Notion-like appearance */
+.main-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.main-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.main-content::-webkit-scrollbar-thumb {
+    background: rgba(55, 53, 47, 0.16);
+    border-radius: 4px;
+}
+
+.main-content::-webkit-scrollbar-thumb:hover {
+    background: rgba(55, 53, 47, 0.24);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .header {
+        padding: 14px 24px;
+    }
+    
+    .main-content {
+        padding: 0 24px 48px;
+        margin-top: 120px;
+    }
+    
+    .title {
+        font-size: 24px;
+    }
+    
+    .nav {
+        gap: 12px;
+    }
+    
+    .nav-link {
+        font-size: 13px;
+        padding: 4px 8px;
+    }
+}

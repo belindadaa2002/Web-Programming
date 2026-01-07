@@ -1,0 +1,17 @@
+{
+  "name": "professional-website",
+  "version": "1.0.0",
+  "description": "Belinda Huang's professional website",
+  "main": "index.html",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "open index.html"
+  },
+  "keywords": ["professional", "website"],
+  "author": "Belinda Huang",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
